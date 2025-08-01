@@ -93,6 +93,20 @@ class CameraOverlayState extends State<CameraOverlay> {
                   ),
                 ),
               ),
+               Positioned(
+                top: 40,
+                left: 20,
+                child: Align(
+                  alignment: Alignment.bottomCenter,
+                  child: FloatingActionButton(
+                    backgroundColor: Colors.white,
+                    child: const Icon(Icons.arrow_back),
+                    onPressed: () {
+                      Navigator.pop(context);
+                    },
+                  ),
+                ),
+              ),
             ],
           );
         } else {
@@ -103,3 +117,4 @@ class CameraOverlayState extends State<CameraOverlay> {
     );
   }
 }
+
