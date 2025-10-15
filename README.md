@@ -15,8 +15,8 @@ The `emirates_id_scanner` package provides a seamless and efficient way to scan 
 
 ### iOS
 
-- Minimum iOS Deployment Target: 12.0
-- Xcode: Version 13.2.1 or newer
+- **Minimum iOS Deployment Target: 15.5** (Required by Google ML Kit)
+- Xcode: Version 15.3.0 or newer
 - Swift Version: Swift 5
 - Architecture Support: ML Kit does not support 32-bit architectures (i386 and armv7). It supports 64-bit architectures (x86_64 and arm64). [Check this list](https://developers.google.com/ml-kit) to see if your device has the required device capabilities.
 
@@ -27,12 +27,12 @@ The `emirates_id_scanner` package provides a seamless and efficient way to scan 
 1. Your Podfile should include:
 
 ```ruby
-platform :ios, '12.0'  # or newer version
+platform :ios, '15.5'  # minimum required version
 
 ...
 
 # add this line:
-$iOSVersion = '12.0'  # or newer version
+$iOSVersion = '15.5'
 
 post_install do |installer|
   # add these lines:
@@ -61,20 +61,20 @@ end
 - and one with the key Privacy - Microphone Usage Description and a usage description.
   If editing Info.plist as text, add:
 
-```
+```xml
 <key>NSCameraUsageDescription</key>
 <string>your usage description here</string>
 <key>NSMicrophoneUsageDescription</key>
 <string>your usage description here</string>
 ```
 
-**Notice** that the minimum IPHONEOS_DEPLOYMENT_TARGET is 12.0, you can set it to something newer but not older.
+**Notice** that the minimum IPHONEOS_DEPLOYMENT_TARGET is 15.5, you can set it to something newer but not older.
 
 ### Android
 
 - **minSdkVersion**: 21
-- **targetSdkVersion**: 33
-- **compileSdkVersion**: 33
+- **targetSdkVersion**: 35
+- **compileSdkVersion**: 35
 
 ## Getting Started
 

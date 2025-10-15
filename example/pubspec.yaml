@@ -1,0 +1,23 @@
+name: emirates_id_scanner_example
+description: Example app demonstrating emirates_id_scanner package usage.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.1.5 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  emirates_id_scanner:
+    path: ../
+  camera: ^0.11.2
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
